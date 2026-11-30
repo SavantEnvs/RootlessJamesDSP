@@ -1,0 +1,9 @@
+project: savantenvs/RootlessJamesDSP
+target: convolver
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/convolver/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_convolver
+    libfuzzer: true
+    timeout: 10

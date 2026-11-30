@@ -1,0 +1,9 @@
+project: savantenvs/RootlessJamesDSP
+target: liveprog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/liveprog/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_liveprog
+    libfuzzer: true
+    timeout: 10

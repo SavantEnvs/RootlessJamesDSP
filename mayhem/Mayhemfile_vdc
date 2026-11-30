@@ -1,0 +1,9 @@
+project: savantenvs/RootlessJamesDSP
+target: vdc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vdc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vdc
+    libfuzzer: true
+    timeout: 10

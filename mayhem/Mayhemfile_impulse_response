@@ -1,0 +1,9 @@
+project: savantenvs/RootlessJamesDSP
+target: impulse-response
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/impulse-response/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_impulse_response
+    libfuzzer: true
+    timeout: 10
